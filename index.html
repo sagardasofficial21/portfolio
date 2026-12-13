@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name — UI/UX Designer, Artist & Filmmaker</title>
+<meta name="description" content="Portfolio of a multidisciplinary creative — UI/UX design, illustration, video editing and documentary filmmaking.">
+
+<script>document.documentElement.classList.replace('no-js','js');</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+
+<body class="is-loading">
+
+<!-- ============ GLOBAL FX ============ -->
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<div class="cursor" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="pre-inner">
+    <div class="pre-count" id="preCount">00</div>
+    <div class="pre-name">Loading the studio</div>
+  </div>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">Your<span class="dot">.</span>Name</a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#craft">Craft</a>
+      <a href="#reel">Showreel</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <a href="#contact" class="magnet nav-cta"><span>Let's talk</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="menu" id="menu">
+  <nav class="menu-links" aria-label="Mobile">
+    <a href="#work">Work</a>
+    <a href="#craft">Craft</a>
+    <a href="#reel">Showreel</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="menu-foot">
+    hello@yourname.com &nbsp;·&nbsp; Instagram &nbsp;·&nbsp; Behance
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="hero-top">
+        <p class="eyebrow" data-reveal>Available for select projects — 2025</p>
+        <p class="hero-loc" data-reveal style="--d:.1s">
+          Based in India<br>Working worldwide
+        </p>
+      </div>
+
+      <h1 class="hero-title lines">
+        <span class="line"><span class="line-i">UI/UX <em class="serif">designer</em></span></span>
+        <span class="line"><span class="line-i">drawing <em class="serif">stories</em></span></span>
+        <span class="line"><span class="line-i">into <em class="serif">motion.</em></span></span>
+      </h1>
+
+      <div class="hero-bottom">
+        <p class="hero-desc" data-reveal style="--d:.45s">
+          I design digital products that feel effortless, illustrate with
+          <strong>graphite and ink</strong>, and cut films that hold attention.
+          Four disciplines — one point of view.
+        </p>
+
+        <div class="hero-actions" data-reveal style="--d:.55s">
+          <a href="#work" class="magnet btn btn-solid">
+            <span>View selected work</span>
+            <span class="arrow">→</span>
+          </a>
+
+          <div class="scroll-cue">
+            <span class="track"></span>
+            <span>Scroll</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MARQUEE ==================== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>UI / UX Design</span><span class="star">✳</span>
+      <span>Product Strategy</span><span class="star">✳</span>
+      <span>Illustration</span><span class="star">✳</span>
+      <span>Video Editing</span><span class="star">✳</span>
+      <span>Documentary</span><span class="star">✳</span>
+      <span>Motion Design</span><span class="star">✳</span>
+
+      <span>UI / UX Design</span><span class="star">✳</span>
+      <span>Product Strategy</span><span class="star">✳</span>
+      <span>Illustration</span><span class="star">✳</span>
+      <span>Video Editing</span><span class="star">✳</span>
+      <span>Documentary</span><span class="star">✳</span>
+      <span>Motion Design</span><span class="star">✳</span>
+    </div>
+  </div>
+
+  <!-- ==================== VISUAL BAND ==================== -->
+  <section class="visual-band">
+    <div class="media reveal-img">
+      <img src="assets/images/hero-band.jpg" alt="Studio workspace" data-parallax="0.12"
+           onerror="this.onerror=null;this.src='https://picsum.photos/seed/studiohero/2000/1200'">
+    </div>
+    <div class="band-caption">
+      <p>Design, drawing and film — built in the same studio.</p>
+      <span class="meta">Est. 2018 — Present</span>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section class="section-pad" id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div>
+          <div class="section-label"><span class="num">01</span> About</div>
+
+          <h2 class="about-title lines">
+            <span class="line"><span class="line-i">A designer who still</span></span>
+            <span class="line"><span class="line-i">draws with a <em class="serif">pencil</em>.</span></span>
+          </h2>
+
+          <p class="about-text split-words">
+            I'm a multidisciplinary creative working at the intersection of product
+            design and visual storytelling. For the last seven years I've helped
+            startups and studios turn complicated ideas into interfaces people
+            actually enjoy using.
+          </p>
+
+          <p class="about-text split-words">
+            Outside the design file, I'm a professional drawing artist, an editor
+            who obsesses over rhythm and colour, and a documentary filmmaker
+            chasing honest stories. That range is not a side note — it's the
+            reason the work feels different.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat" data-reveal style="--d:0s">
+              <div class="num">07<em>+</em></div>
+              <div class="lbl">Years designing</div>
+            </div>
+            <div class="stat" data-reveal style="--d:.1s">
+              <div class="num">60<em>+</em></div>
+              <div class="lbl">Projects shipped</div>
+            </div>
+            <div class="stat" data-reveal style="--d:.2s">
+              <div class="num">12</div>
+              <div class="lbl">Films directed</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual" data-reveal style="--d:.2s">
+          <div class="media reveal-img">
+            <img src="assets/images/portrait.jpg" alt="Portrait of the designer" data-parallax="0.08"
+                 onerror="this.onerror=null;this.src='https://picsum.photos/seed/portraitme/900/1200'">
+          </div>
+          <div class="about-badge">Open<br>to work</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WORK ==================== -->
+  <section class="section-pad" id="work" style="padding-top:0">
+    <div class="container">
+
+      <div class="work-head">
+        <div>
+          <div class="section-label"><span class="num">02</span> Selected Work</div>
+          <h2 class="lines">
+            <span class="line"><span class="line-i">Things I've <em class="serif">made</em>.</span></span>
+          </h2>
+        </div>
+        <p data-reveal>A small selection of product, brand and film work from the last few years.</p>
+      </div>
+
+      <div class="projects">
+
+        <a href="#" class="project">
+          <div class="project-media reveal-img">
+            <img src="assets/images/work-northbank.jpg" alt="Fintech app interface"
+                 onerror="this.onerror=null;this.src='https://picsum.photos/seed/proj-fintech/1400/1050'">
+            <div class="project-overlay">
+              <span class="view-pill">View case study <span>→</span></span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-index" data-reveal>— 01</div>
+            <h3 class="project-title" data-reveal style="--d:.05s">Northbank — Banking, simplified</h3>
+            <p class="project-sub" data-reveal style="--d:.1s">
+              End-to-end product design for a mobile-first neobank. Research,
+              design system and a 40% lift in onboarding completion.
+            </p>
+            <div class="tags" data-reveal style="--d:.15s">
+              <span>UX Research</span><span>UI Design</span><span>Design System</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="project">
+          <div class="project-media reveal-img">
+            <img src="assets/images/work-faces.jpg" alt="Illustration series"
+                 onerror="this.onerror=null;this.src='https://picsum.photos/seed/proj-art/1400/1050'">
+            <div class="project-overlay">
+              <span class="view-pill">View project <span>→</span></span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-index" data-reveal>— 02</div>
+            <h3 class="project-title" data-reveal style="--d:.05s">Faces — a graphite series</h3>
+            <p class="project-sub" data-reveal style="--d:.1s">
+              A personal collection of 24 hand-drawn portraits exploring memory,
+              identity and the quiet weight of a stare.
+            </p>
+            <div class="tags" data-reveal style="--d:.15s">
+              <span>Drawing</span><span>Graphite</span><span>Editorial</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="project">
+          <div class="project-media reveal-img">
+            <img src="assets/images/work-salt-silence.jpg" alt="Documentary still"
+                 onerror="this.onerror=null;this.src='https://picsum.photos/seed/proj-film/1400/1050'">
+            <div class="project-overlay">
+              <span class="view-pill">Watch film <span>→</span></span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-index" data-reveal>— 03</div>
+            <h3 class="project-title" data-reveal style="--d:.05s">Salt &amp; Silence</h3>
+            <p class="project-sub" data-reveal style="--d:.1s">
+              A 22-minute documentary following three generations of salt farmers
+              on the western coast. Directed, shot and edited in-house.
+            </p>
+            <div class="tags" data-reveal style="--d:.15s">
+              <span>Direction</span><span>Cinematography</span><span>Edit</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="project">
+          <div class="project-media reveal-img">
+            <img src="assets/images/work-orbit.jpg" alt="Brand identity"
+                 onerror="this.onerror=null;this.src='https://picsum.photos/seed/proj-brand/1400/1050'">
+            <div class="project-overlay">
+              <span class="view-pill">View case study <span>→</span></span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-index" data-reveal>— 04</div>
+            <h3 class="project-title" data-reveal style="--d:.05s">Orbit — identity &amp; web</h3>
+            <p class="project-sub" data-reveal style="--d:.1s">
+              A full brand and website build for a creative studio — logotype,
+              motion language and a scroll-driven marketing site.
+            </p>
+            <div class="tags" data-reveal style="--d:.15s">
+              <span>Branding</span><span>Web Design</span><span>Motion</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CRAFT ==================== -->
+  <section class="craft" id="craft">
+    <div class="craft-pin">
+
+      <div class="craft-head">
+        <div>
+          <div class="section-label" style="margin-bottom:1rem">
+            <span class="num">03</span> The Craft
+          </div>
+          <h2 class="lines">
+            <span class="line"><span class="line-i">Four disciplines,</span></span>
+            <span class="line"><span class="line-i">one <em class="serif">eye</em>.</span></span>
+          </h2>
+        </div>
+        <span class="hint">Scroll to explore</span>
+      </div>
+
+      <div class="craft-track" id="craftTrack">
+
+        <article class="craft-card">
+          <div class="bg"><img src="assets/images/craft-ui.jpg" alt=""
+            onerror="this.onerror=null;this.src='https://picsum.photos/seed/craft-ui/1000/1200'"></div>
+          <span class="craft-num">01</span>
+          <h3>UI / UX Design</h3>
+          <p>Interfaces that feel inevitable — grounded in research, sharpened by taste.</p>
+          <ul class="craft-list"><li>Figma</li><li>Prototyping</li><li>Design Systems</li><li>Research</li></ul>
+        </article>
+
+        <article class="craft-card">
+          <div class="bg"><img src="assets/images/craft-illustration.jpg" alt=""
+            onerror="this.onerror=null;this.src='https://picsum.photos/seed/craft-art/1000/1200'"></div>
+          <span class="craft-num">02</span>
+          <h3>Illustration &amp; Drawing</h3>
+          <p>Graphite, ink and imagination. Portraits, editorial art and concept work.</p>
+          <ul class="craft-list"><li>Graphite</li><li>Ink</li><li>Portraits</li><li>Concept Art</li></ul>
+        </article>
+
+        <article class="craft-card">
+          <div class="bg"><img src="assets/images/craft-video.jpg" alt=""
+            onerror="this.onerror=null;this.src='https://picsum.photos/seed/craft-edit/1000/1200'"></div>
+          <span class="craft-num">03</span>
+          <h3>Video Editing</h3>
+          <p>Rhythm, cuts and colour. Stories found in the timeline, not just the frame.</p>
+          <ul class="craft-list"><li>Premiere Pro</li><li>DaVinci</li><li>Motion</li><li>Sound Design</li></ul>
+        </article>
+
+        <article class="craft-card">
+          <div class="bg"><img src="assets/images/craft-documentary.jpg" alt=""
+            onerror="this.onerror=null;this.src='https://picsum.photos/seed/craft-film/1000/1200'"></div>
+          <span class="craft-num">04</span>
+          <h3>Documentary</h3>
+          <p>Real stories, told honestly. Direction, cinematography and patient listening.</p>
+          <ul class="craft-list"><li>Direction</li><li>Camera</li><li>Interview</li><li>Colour</li></ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SHOWREEL ==================== -->
+  <section class="section-pad" id="reel">
+    <div class="container">
+
+      <div class="work-head">
+        <div>
+          <div class="section-label"><span class="num">04</span> Showreel</div>
+          <h2 class="lines">
+            <span class="line"><span class="line-i">Press <em class="serif">play</em>.</span></span>
+          </h2>
+        </div>
+        <p data-reveal>Two minutes of interfaces, ink and frame-by-frame storytelling.</p>
+      </div>
+
+      <div class="reel-wrap reveal-img" id="reelWrap">
+        <video id="reelVideo" playsinline preload="metadata"
+               poster="assets/images/showreel-poster.jpg">
+          <source src="assets/video/showreel.mp4" type="video/mp4">
+        </video>
+
+        <div class="reel-cover" id="reelCover">
+          <button class="play-btn" id="playBtn" aria-label="Play showreel">
+            <svg width="26" height="30" viewBox="0 0 26 30" fill="none">
+              <path d="M25 13.27a2 2 0 0 1 0 3.46L3 29.19a2 2 0 0 1-3-1.73V2.54A2 2 0 0 1 3 .81l22 12.46Z" fill="currentColor"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="reel-meta">
+          <h3>Showreel — 2025</h3>
+          <span class="dur">02:14 · Sound On</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== GALLERY ==================== -->
+  <section class="section-pad" style="padding-top:0">
+    <div class="container">
+
+      <div class="work-head">
+        <div>
+          <div class="section-label"><span class="num">05</span> The Sketchbook</div>
+          <h2 class="lines">
+            <span class="line"><span class="line-i">Drawn by <em class="serif">hand</em>.</span></span>
+          </h2>
+        </div>
+        <p data-reveal>Selected graphite and ink studies — personal work, 2021—2025.</p>
+      </div>
+
+      <div class="gallery">
+        <figure class="reveal-img">
+          <img src="assets/images/sketch-01.jpg" alt="Graphite portrait study"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/draw1/800/1000'">
+          <figcaption>Study No. 04 — Graphite</figcaption>
+        </figure>
+        <figure class="reveal-img">
+          <img src="assets/images/sketch-02.jpg" alt="Ink illustration"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/draw2/800/620'">
+          <figcaption>Quiet Hours — Ink</figcaption>
+        </figure>
+        <figure class="reveal-img">
+          <img src="assets/images/sketch-03.jpg" alt="Charcoal figure drawing"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/draw3/800/1100'">
+          <figcaption>Figure Study — Charcoal</figcaption>
+        </figure>
+        <figure class="reveal-img">
+          <img src="assets/images/sketch-04.jpg" alt="Concept sketch"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/draw4/800/700'">
+          <figcaption>Concept Sheet — Pencil</figcaption>
+        </figure>
+        <figure class="reveal-img">
+          <img src="assets/images/sketch-05.jpg" alt="Portrait drawing"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/draw5/800/950'">
+          <figcaption>Untitled — Graphite</figcaption>
+        </figure>
+        <figure class="reveal-img">
+          <img src="assets/images/sketch-06.jpg" alt="Ink wash drawing"
+               onerror="this.onerror=null;this.src='https://picsum.photos/seed/draw6/800/640'">
+          <figcaption>Monsoon — Ink Wash</figcaption>
+        </figure>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section class="contact section-pad" id="contact">
+    <div class="container">
+
+      <div class="section-label" style="justify-content:center">
+        <span class="num">06</span> Contact
+      </div>
+
+      <h2 class="contact-title lines">
+        <span class="line"><span class="line-i">Let's make</span></span>
+        <span class="line"><span class="line-i">something <em class="serif">worth</em></span></span>
+        <span class="line"><span class="line-i">watching.</span></span>
+      </h2>
+
+      <a href="mailto:hello@yourname.com" class="magnet contact-mail" data-reveal style="--d:.2s">
+        <span>hello@yourname.com</span>
+      </a>
+
+      <div class="socials" data-reveal style="--d:.3s">
+        <a href="#" target="_blank" rel="noopener">Instagram</a>
+        <a href="#" target="_blank" rel="noopener">Behance</a>
+        <a href="#" target="_blank" rel="noopener">Dribbble</a>
+        <a href="#" target="_blank" rel="noopener">Vimeo</a>
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© 2025 Your Name. Designed &amp; built with care.</span>
+    <a href="#top" class="to-top">
+      Back to top
+      <span class="circle">
+        <svg width="11" height="12" viewBox="0 0 11 12" fill="none">
+          <path d="M5.5 11V1M5.5 1L1 5.5M5.5 1L10 5.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+    </a>
+  </div>
+</footer>
+
+</body>
+</html>
